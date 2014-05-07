@@ -12,9 +12,11 @@ $> mongod
 open another terminal and 
 
 $> mongorestore -h localhost -d leanote --directoryperdb path_to_leante/mongodb_backup/leanote_install_data
+```
 
 ## set user and password
 
+```
 $> mongo
 > show dbs;
 > use leanote;
